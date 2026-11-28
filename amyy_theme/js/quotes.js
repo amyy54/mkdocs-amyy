@@ -1,14 +1,4 @@
-const quotes = [
-  "On a completely different note... can I have another piece of cake?",
-  "Step 2: World Domination",
-  "It is foolish to run the risk of going mad for vanity's sake",
-  "Everything is improvised",
-  "and a smile",
-  "de juger, c'est facile, surtout quand on n'y a pas goûté",
-  "Just be a rock",
-  "And everyone is alive, somewhere in time",
-  "The only roads are cul-de-sacs",
-];
+const quotes = JSON.parse(document.getElementById("config_quotes").textContent)
 
 let selectedQuote = "";
 

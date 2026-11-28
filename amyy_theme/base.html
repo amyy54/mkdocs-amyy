@@ -14,6 +14,9 @@
   <meta name="msapplication-TileColor" content="#603cba" />
   <meta name="theme-color" content="#25222a" />
   {% if page.meta.quotes_js %}
+  <script id="config_quotes" type="application/json">
+  {{ config.theme.frontpage_quotes | default([], true) | tojson }}
+  </script>
   <script src="{{ config.theme.js_location }}/quotes.js"></script>
   {% endif %}
   <link rel="stylesheet" href="{{ config.theme.css_location }}/main.css" />
